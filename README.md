@@ -2,8 +2,9 @@
 
 Source of the information page of CHEF, the Cosmic Himalayas Extended Field, served by GitHub Pages from the `main`
 branch at https://cosmic-himalayas.github.io/chef/. Plain HTML, CSS and one small script with no build step: `index.html` is the page; `assets/style.css` the
-style; `assets/theme.js` the theme switch (automatic by default, following the system; a visitor's day or night choice is
-kept in localStorage); the header also links the collaboration viewer, which asks for a sign-in by e-mail; `assets/field.js` draws the sky map of the first screen from `assets/field.json`, a random sample of 7,000
+style; `assets/theme.js` the theme switch (night by default; a visitor's day or night choice is kept in localStorage);
+the header also links the collaboration viewer on CHEF2026 v1.0 (https://chef-collab.yoemanastro.workers.dev/, behind a
+Cloudflare Access sign-in by e-mail); `assets/field.js` draws the sky map of the first screen from `assets/field.json`, a random sample of 7,000
 bright objects shown by the public sky viewer and the positions of the 11 quasars of Liang et al. (2025). The sky viewer (https://chef-sky.yoemanastro.workers.dev/) is linked twice in `index.html`, from the two "Open the
 sky viewer" buttons.
 
