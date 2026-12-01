@@ -314,6 +314,8 @@ h3 { margin: 0 0 12px; font-size: 16px; font-weight: 650; }
 .foot-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 32px; }
 .foot p { margin: 0; }
 .foot strong { color: var(--text-2); }
+.foot-contact { line-height: 1.65; }
+.foot-contact strong { display: block; margin-bottom: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
