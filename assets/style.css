@@ -232,7 +232,8 @@ h1 {
   box-shadow: var(--shadow);
   backdrop-filter: blur(10px);
 }
-.map canvas { display: block; width: 100%; aspect-ratio: 1.12; border-radius: 14px; background: radial-gradient(70% 70% at 50% 50%, var(--bg-2), var(--bg)); }
+.map canvas { display: block; width: 100%; aspect-ratio: 1.12; border-radius: 14px; background: radial-gradient(70% 70% at 50% 50%, var(--bg-2), var(--bg)); cursor: pointer; }
+.map canvas:focus-visible { outline: 2px solid rgba(var(--ring), 0.9); outline-offset: 3px; }
 .map figcaption { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 12px 6px 2px; color: var(--muted); font-size: 12.5px; }
 .key { display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; vertical-align: 1px; }
 .key.star { background: rgba(var(--star), 0.7); }
