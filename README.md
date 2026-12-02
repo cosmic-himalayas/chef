@@ -10,6 +10,10 @@ sky viewer" buttons.
 
 Local preview: `python3 -m http.server 8782`, then open http://127.0.0.1:8782/.
 
+## Visitor analytics
+
+`index.html` includes the cookie-free Cloudflare Web Analytics beacon for `cosmic-himalayas.github.io` (ingest-only token; reports are visible only in the owner's private Cloudflare account).
+
 ## arXiv links of CHEF I and CHEF II
 
 Until the papers have arXiv numbers, the "(arXiv)" links of CHEF I and CHEF II search arXiv for the paper title (2026-12-02). Replace them with `https://arxiv.org/abs/<number>` once posted.
