@@ -16,4 +16,4 @@ Local preview: `python3 -m http.server 8782`, then open http://127.0.0.1:8782/.
 
 ## arXiv links of CHEF I and CHEF II
 
-Until the papers have arXiv numbers, the "(arXiv)" links of CHEF I and CHEF II search arXiv for the paper title (2026-12-02). Replace them with `https://arxiv.org/abs/<number>` once posted.
+CHEF I (`https://arxiv.org/abs/2611.38140`) and CHEF II (`https://arxiv.org/abs/2611.38161`) link directly to their arXiv abstracts (updated 2026-12-02).
